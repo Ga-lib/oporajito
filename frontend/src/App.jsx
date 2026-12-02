@@ -1,6 +1,6 @@
 import React from "react";
 import { HashRouter, Routes, Route, useLocation, Navigate } from "react-router-dom";
-import { AuthProvider, useAuth } from "./context/AuthContext";
+import { AuthProvider } from "./context/AuthContext";
 import { AppProvider, useApp } from "./context/AppContext";
 
 import Login from "./pages/Login";

@@ -5,7 +5,7 @@ import { useApp } from "../context/AppContext";
 import { reviewsApi } from "../api";
 import StarRating from "../components/StarRating";
 import AppHeader from "../components/AppHeader";
-import { avatarOptions, popularSkillTags, all64Districts } from "../data/bangladeshDistricts";
+import { avatarOptions, all64Districts } from "../data/bangladeshDistricts";
 import "./Profile.css";
 
 export default function Profile() {

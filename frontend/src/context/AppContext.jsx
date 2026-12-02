@@ -1,7 +1,7 @@
 import React, { createContext, useContext, useState, useMemo, useEffect } from "react";
 import { neighbors as initialNeighbors, initialRequests, initialConversations, initialNotifications } from "../data/mockData";
 import { useAuth } from "./AuthContext";
-import { usersApi, requestsApi, notificationsApi, chatApi, reviewsApi } from "../api";
+import { usersApi, requestsApi, notificationsApi, reviewsApi } from "../api";
 
 const AppContext = createContext(null);
 

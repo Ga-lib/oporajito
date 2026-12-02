@@ -38,7 +38,7 @@ export default function Login() {
     });
   };
 
-  const useQuickTestNumber = (number, isNew = false) => {
+  const fillTestNumber = (number, isNew = false) => {
     setPhone(number);
     setIsNewUserChecked(isNew);
     setError("");
@@ -112,14 +112,14 @@ export default function Login() {
             <button
               type="button"
               className="shortcut-pill"
-              onClick={() => useQuickTestNumber("01712345678", false)}
+              onClick={() => fillTestNumber("01712345678", false)}
             >
               Existing: 01712345678
             </button>
             <button
               type="button"
               className="shortcut-pill shortcut-pill--new"
-              onClick={() => useQuickTestNumber("01999888777", true)}
+              onClick={() => fillTestNumber("01999888777", true)}
             >
               New User: 01999888777
             </button>
