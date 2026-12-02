@@ -1,5 +1,5 @@
 import React from "react";
-import { useNavigate, useLocation, NavLink } from "react-router-dom";
+import { useNavigate, NavLink } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import { useApp } from "../context/AppContext";
 import "./AppHeader.css";
@@ -12,7 +12,6 @@ export default function AppHeader({
   onOpenDistrictPicker
 }) {
   const navigate = useNavigate();
-  const location = useLocation();
   const { user } = useAuth();
   const { unreadNotificationsCount, pendingRequestsCount, unreadMessagesCount, theme, toggleTheme } = useApp();
 
